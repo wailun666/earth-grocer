@@ -16,6 +16,8 @@ services:
         sync: false
       - key: DB_PASS
         sync: false
+      - key: DB_SSL_CA
+        value: /etc/ssl/certs/isrgrootx1.pem
       # Optional integrations (empty values disable the features)
       - key: STRIPE_PUBLISHABLE_KEY
         sync: false

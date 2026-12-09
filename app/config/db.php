@@ -8,6 +8,7 @@ class Database {
     private $db_name;
     private $username;
     private $password;
+    private $ssl_ca;
     private static $instance = null;
     public $conn;
 
@@ -17,6 +18,7 @@ class Database {
         $this->db_name = getenv('DB_NAME') ?: 'earthgrocer';
         $this->username = getenv('DB_USER') ?: 'root';
         $this->password = getenv('DB_PASS') ?: '';
+        $this->ssl_ca = getenv('DB_SSL_CA') ?: '';
         $this->connect();
     }
 
@@ -39,10 +41,20 @@ class Database {
     public function connect() {
         if ($this->conn === null) {
             try {
+                $options = [];
+                // When DB_SSL_CA is set (e.g. TiDB Cloud, which requires
+                // TLS), connect over SSL and verify the server certificate.
+                if ($this->ssl_ca !== '') {
+                    $options = [
+                        PDO::MYSQL_ATTR_SSL_CA => $this->ssl_ca,
+                        PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => true,
+                    ];
+                }
                 $this->conn = new PDO(
                     "mysql:host=" . $this->host . ";dbname=" . $this->db_name . ";charset=utf8mb4",
                     $this->username,
-                    $this->password
+                    $this->password,
+                    $options
                 );
                 $this->conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
                 $this->conn->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_OBJ);
