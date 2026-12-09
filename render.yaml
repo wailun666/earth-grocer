@@ -2,7 +2,6 @@ services:
   - type: web
     name: earth-grocer
     runtime: docker
-    repo: https://github.com/wailun666/earth-grocer
     plan: free
     healthCheckPath: /
     envVars:
