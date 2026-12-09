@@ -6,6 +6,8 @@ services:
     plan: free
     healthCheckPath: /
     envVars:
+      - key: PORT
+        value: "80"
       - key: DB_HOST
         sync: false
       - key: DB_NAME
