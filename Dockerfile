@@ -15,8 +15,10 @@ COPY . .
 # server certificate.
 RUN cp deploy/isrgrootx1.pem /etc/ssl/certs/isrgrootx1.pem
 
-# Install Composer dependencies (composer.phar is committed in the repo)
-RUN php composer.phar install --no-dev --optimize-autoloader
+# Composer dependencies: vendor/ is committed to the repo so the image
+# build needs no network access (Render's build environment cannot always
+# reach packagist.org). The install step only runs if vendor/ is missing.
+RUN if [ ! -d vendor ]; then php composer.phar install --no-dev --optimize-autoloader; fi
 
 # Frontend entry point is index.php at the web root (query-string routing),
 # admin portal lives under /cms
