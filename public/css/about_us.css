@@ -1,0 +1,155 @@
+.about-page-wrapper {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-heading {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.page-subtitle {
+  font-size: 14px;
+  margin-bottom: 24px;
+  color: #666;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 2.1fr 1.0fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.neo-card {
+  border: 2px solid var(--primary);
+  background-color: var(--secondary);
+  border-radius: 12px;
+  padding: 22px 24px 20px;
+  box-shadow: var(--shadow);
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.neo-card::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  right: -6px;
+  bottom: -6px;
+  border: 1px solid var(--primary);
+  border-radius: 12px;
+  z-index: -1;
+}
+
+.card-header {
+  border-bottom: 2px solid var(--primary);
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+  text-transform: uppercase;
+}
+
+.card-body-text p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-size: 15px;
+  text-align: justify;
+}
+
+.highlight-text {
+  background-color: #dcedc8;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.values-list {
+  width: 100%;
+}
+
+.value-item {
+  display: flex;
+  gap: 20px;
+  padding: 15px 0;
+  align-items: flex-start;
+}
+
+.value-item + .value-item {
+  border-top: 2px dashed var(--primary);
+}
+
+.value-content {
+  flex: 1;
+}
+
+.value-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--primary);
+  text-transform: uppercase;
+}
+
+.value-desc {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #333;
+}
+
+.store-block {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.card-divider {
+  border-top: 2px solid var(--primary);
+  margin: 15px 0;
+}
+
+.logo-block {
+    width: 100%;
+    text-align: center;
+}
+
+.map-section {
+  width: 100%;
+  margin-top: 0px;
+}
+
+.map-wrapper {
+  width: 100%;
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #eee;
+}
+
+.map-wrapper iframe {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .sidebar-content {
+    order: 2;
+  }
+}
