@@ -858,4 +858,3 @@ class AuthController
         exit;
     }
 }
-?>

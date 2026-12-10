@@ -46,4 +46,3 @@ class MemberWalletModel extends Model {
         ]);
     }
 }
-?>

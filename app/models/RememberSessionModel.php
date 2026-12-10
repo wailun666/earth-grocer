@@ -81,4 +81,3 @@ class RememberSessionModel extends Model {
         return $stmt->execute([':token' => $hashedToken]);
     }
 }
-?>

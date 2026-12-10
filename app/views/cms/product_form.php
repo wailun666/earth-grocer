@@ -154,4 +154,3 @@ if (!isset($formData['category_id']) && $selectedCategory) {
 
 require __DIR__ . '/general_form.php';
 
-?>

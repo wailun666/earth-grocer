@@ -71,4 +71,3 @@ class VerificationTokenModel extends Model {
         return $stmt->execute();
     }
 }
-?>

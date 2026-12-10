@@ -78,4 +78,3 @@ $formConfig = [
 
 $formData = $_SESSION['old_input'] ?? $brand;
 include __DIR__ . '/general_form.php';
-?>

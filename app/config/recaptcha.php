@@ -6,4 +6,3 @@ return [
     'secret_key' => getenv('RECAPTCHA_SECRET_KEY') ?: '',
     'verify_url' => 'https://www.google.com/recaptcha/api/siteverify'
 ];
-?>

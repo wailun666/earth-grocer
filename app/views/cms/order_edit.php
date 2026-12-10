@@ -320,4 +320,3 @@ if ($isDetailsLocked) {
     </style>';
 }
 include __DIR__ . '/general_form.php';
-?>

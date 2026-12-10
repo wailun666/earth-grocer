@@ -81,4 +81,3 @@ class AttemptsModel extends Model {
         return $result['count'] ?? 0;
     }
 }
-?>

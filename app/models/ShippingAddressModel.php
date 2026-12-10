@@ -125,4 +125,3 @@ class ShippingAddressModel extends Model {
         return $stmt->execute([':member_id' => $memberId]);
     }
 }
-?>

@@ -197,4 +197,3 @@ unset($_SESSION['old_input']);
 unset($_SESSION['errors']);
 unset($_SESSION['errorMessage']);
 unset($_SESSION['successMessage']);
-?>

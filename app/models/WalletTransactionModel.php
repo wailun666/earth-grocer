@@ -71,4 +71,3 @@ class WalletTransactionModel extends Model {
         return $stmt->fetchColumn();
     }
 }
-?>

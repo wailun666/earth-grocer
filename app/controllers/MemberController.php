@@ -899,4 +899,3 @@ class MemberController
         exit;
     }
 }
-?>

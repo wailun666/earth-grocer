@@ -536,4 +536,3 @@ class ProfileController
         exit;
     }
 }
-?>

@@ -14,5 +14,3 @@ class Model {
         return $this->conn;
     }
 }
-?>
-

@@ -232,4 +232,3 @@ class MemberModel extends Model {
         return $stmt->execute([':id' => $memberId]);
     }
 }
-?>

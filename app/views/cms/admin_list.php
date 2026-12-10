@@ -98,4 +98,3 @@ $listConfig = [
 $listData = json_decode(json_encode($admins), true);
 
 include __DIR__ . '/general_list.php';
-?>

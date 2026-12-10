@@ -52,4 +52,3 @@ class RecaptchaHelper
         return isset($json['success']) && $json['success'] === true;
     }
 }
-?>

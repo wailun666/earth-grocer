@@ -110,4 +110,4 @@ if ($currentPage !== null && $totalPages !== null && $totalPages > 1) {
         </ul>
     </nav>
 </div>
-<?php } ?> 
+<?php } 
