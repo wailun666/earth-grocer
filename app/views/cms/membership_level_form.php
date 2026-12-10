@@ -1,14 +1,14 @@
 <?php
 
-// Convert database paths (public/images/...) to absolute web paths (/earth_grocer/public/images/...)
+// Convert database paths (public/images/...) to absolute web paths (/public/images/...)
 $imageOpenPreview = '';
 if ($isEdit && !empty($level['image_open'])) {
-    $imageOpenPreview = '/earth_grocer/' . $level['image_open'];
+    $imageOpenPreview = '/' . $level['image_open'];
 }
 
 $imageClosedPreview = '';
 if ($isEdit && !empty($level['image_closed'])) {
-    $imageClosedPreview = '/earth_grocer/' . $level['image_closed'];
+    $imageClosedPreview = '/' . $level['image_closed'];
 }
 
 $formConfig = [

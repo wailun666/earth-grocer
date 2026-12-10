@@ -773,7 +773,7 @@ class MemberController
                 // Use domain from server or config, fallback to localhost
                 $protocol = isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https://' : 'http://';
                 $host = $_SERVER['HTTP_HOST'] ?? 'localhost';
-                $baseUrl = $protocol . $host . '/earth_grocer';
+                $baseUrl = $protocol . $host . '/';
 
                 $mail->isSMTP();
                 $mail->Host = $emailConfig['smtp_host'];
@@ -843,7 +843,7 @@ class MemberController
         require_once __DIR__ . '/../../vendor/autoload.php';
         $emailConfig = require __DIR__ . '/../config/email.php';
         
-        $baseUrl = 'http://localhost/earth_grocer';
+        $baseUrl = 'http://localhost/';
         $link = "{$baseUrl}/index.php?controller=auth&action=setup-password&token={$token}";
 
         $mail = new \PHPMailer\PHPMailer\PHPMailer(true);

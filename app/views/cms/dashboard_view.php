@@ -12,7 +12,7 @@ require_once __DIR__ . '/../../helpers/Icons.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard - Earth Grocer</title>
-    <link rel="stylesheet" href="/earth_grocer/public/css/cms.css">
+    <link rel="stylesheet" href="/public/css/cms.css">
 </head>
 <body>
     <div class="page-layout">

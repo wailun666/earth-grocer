@@ -12,7 +12,7 @@
     <?php include __DIR__ . '/header.php'; ?>
     <?php
         // Ensure asset paths consistently include the public directory
-        $assetBase = '/earth_grocer/public/';
+        $assetBase = '/public/';
         $resolveImage = function ($imgUrl) use ($assetBase) {
             if (empty($imgUrl)) {
                 return $assetBase . 'images/logo.png';

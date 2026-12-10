@@ -19,7 +19,7 @@ $listData = $listData ?? [];
 <head>
     <meta charset="UTF-8">
     <title><?= htmlspecialchars($title) ?></title>
-    <link rel="stylesheet" href="/earth_grocer/public/css/cms.css">
+    <link rel="stylesheet" href="/public/css/cms.css">
 </head>
 
 <body>
@@ -263,7 +263,7 @@ $listData = $listData ?? [];
     <?php if (!empty($search['show_export'])): ?>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
-        <script src="/earth_grocer/public/js/export.js"></script>
+        <script src="/public/js/export.js"></script>
         <script>
             initExcelExport('exportExcel', <?= !empty($actions) ? 'true' : 'false' ?>);
         </script>

@@ -451,7 +451,7 @@ class AuthController
         $emailConfig = require __DIR__ . '/../config/email.php';
         
         // Use localhost for development
-        $baseUrl = 'http://localhost/earth_grocer';
+        $baseUrl = 'http://localhost/';
 
         $mail = new \PHPMailer\PHPMailer\PHPMailer(true);
 

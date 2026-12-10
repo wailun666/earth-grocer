@@ -229,7 +229,7 @@ class OrderController
 
         ob_clean();
 
-        $logo = $_SERVER['DOCUMENT_ROOT'] . '/earth_grocer/public/images/logo.png';
+        $logo = $_SERVER['DOCUMENT_ROOT'] . '/public/images/logo.png';
 
         $orderId = $_GET['orderId'] ?? throw new Exception('Order ID cannot be null.');
 
@@ -448,7 +448,7 @@ class OrderController
         require_once __DIR__ . '/../../vendor/autoload.php';
         $emailConfig = require __DIR__ . '/../config/email.php';
 
-        $baseUrl = 'http://localhost/earth_grocer';
+        $baseUrl = 'http://localhost/';
 
         $mail = new \PHPMailer\PHPMailer\PHPMailer(true);
 

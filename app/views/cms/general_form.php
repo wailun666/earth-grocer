@@ -33,7 +33,7 @@ $defaultCountryCodes = [
 <head>
     <meta charset="UTF-8">
     <title><?= htmlspecialchars($title) ?></title>
-    <link rel="stylesheet" href="/earth_grocer/public/css/cms.css">
+    <link rel="stylesheet" href="/public/css/cms.css">
     <?php foreach ((array)$extraCss as $css): ?>
         <link rel="stylesheet" href="<?= htmlspecialchars($css) ?>">
     <?php endforeach; ?>
@@ -247,8 +247,8 @@ $defaultCountryCodes = [
 </div>
 
 <?php if (!empty($scripts)): ?>
-<script src="/earth_grocer/public/js/form-validation.js"></script>
-<script src="/earth_grocer/public/js/previewImage.js"></script>
+<script src="/public/js/form-validation.js"></script>
+<script src="/public/js/previewImage.js"></script>
 <script>
     initInputFilters(<?= json_encode($scripts) ?>);
 </script>

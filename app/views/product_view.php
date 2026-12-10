@@ -9,7 +9,7 @@
 <body>
 <?php include __DIR__ . '/header.php'; ?>
 <?php
-    $assetBase = '/earth_grocer/public/';
+    $assetBase = '/public/';
     $resolveImage = function ($imgUrl) use ($assetBase) {
         if (empty($imgUrl)) {
             return $assetBase . 'images/logo.png';

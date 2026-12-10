@@ -14,7 +14,7 @@
     <?php include __DIR__ . '/header.php' ?>
     <?php flash_alert() ?>
     <?php
-        $assetBase = '/earth_grocer/public/';
+        $assetBase = '/public/';
         $resolveImage = function ($imgUrl) use ($assetBase) {
             if (empty($imgUrl)) {
                 return $assetBase . 'images/logo.png';

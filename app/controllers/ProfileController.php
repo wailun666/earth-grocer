@@ -485,7 +485,7 @@ class ProfileController
         require_once __DIR__ . '/../../vendor/autoload.php';
         $emailConfig = require __DIR__ . '/../config/email.php';
         
-        $baseUrl = 'http://localhost/earth_grocer';
+        $baseUrl = 'http://localhost/';
         $link = "{$baseUrl}/index.php?controller=profile&action=verify-new-email&token={$token}";
 
         $mail = new \PHPMailer\PHPMailer\PHPMailer(true);

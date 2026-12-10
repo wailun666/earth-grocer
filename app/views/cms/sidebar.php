@@ -5,7 +5,7 @@ $adminUsername = $_SESSION['admin_username'] ?? 'Staff';
 $adminRole = $_SESSION['admin_role'] ?? 'Staff';
 ?>
 
-<link rel="stylesheet" href="/earth_grocer/public/css/sidebar.css">
+<link rel="stylesheet" href="/public/css/sidebar.css">
 
 <div class="sidebar-container">
     <aside id="sidebar">
@@ -144,4 +144,4 @@ $adminRole = $_SESSION['admin_role'] ?? 'Staff';
     </aside>
 </div>
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="/earth_grocer/public/js/sidebar.js"></script>
+<script src="/public/js/sidebar.js"></script>

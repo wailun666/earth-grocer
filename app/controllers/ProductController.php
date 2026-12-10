@@ -462,13 +462,13 @@ class ProductController
             $items = array_map(function ($row) {
                 $rawImg = $row['image_url'] ?? '';
                 if (empty($rawImg)) {
-                    $img = '/earth_grocer/public/images/logo.png';
+                    $img = '/public/images/logo.png';
                 } elseif (preg_match('#^https?://#i', $rawImg)) {
                     $img = $rawImg;
                 } else {
                     $clean = ltrim($rawImg, '/');
                     $clean = preg_replace('#^public/#', '', $clean);
-                    $img = '/earth_grocer/public/' . $clean;
+                    $img = '/public/' . $clean;
                 }
                 return [
                     'id' => (int)($row['product_id'] ?? 0),

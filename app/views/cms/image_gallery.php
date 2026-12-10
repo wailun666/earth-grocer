@@ -14,7 +14,7 @@
  *     'entity_key' => 'product_id',             // POST field name for owning entity
  *     'entity_id' => $product['product_id'] ?? '', // owning entity id
  *     'confirm_text' => 'Remove this image?',   // optional confirmation text
- *     'base_url' => '/earth_grocer/public',     // optional base for relative URLs
+ *     'base_url' => '/public',     // optional base for relative URLs
  * ]);
  */
 if (!function_exists('renderCmsImageGallery')) {
@@ -30,7 +30,7 @@ if (!function_exists('renderCmsImageGallery')) {
         $entityKey = $config['entity_key'] ?? '';
         $entityId = $config['entity_id'] ?? '';
         $confirmText = $config['confirm_text'] ?? 'Remove this image?';
-        $baseUrl = rtrim($config['base_url'] ?? '/earth_grocer/public', '/');
+        $baseUrl = rtrim($config['base_url'] ?? '/public', '/');
         $lightboxId = $idPrefix . '-lightbox';
         $existingId = $idPrefix . '-existing';
         $previewId = $idPrefix . '-preview';
@@ -45,7 +45,7 @@ if (!function_exists('renderCmsImageGallery')) {
             }
 
             $path = ltrim($path, '/');
-            $path = preg_replace('#^earth_grocer/#i', '', $path);
+            $path = preg_replace('#^/#i', '', $path);
             $path = preg_replace('#^public/#i', '', $path);
 
             return $baseUrl . '/' . $path;

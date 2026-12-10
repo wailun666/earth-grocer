@@ -32,10 +32,10 @@ $formConfig = [
     'enctype' => 'multipart/form-data',
     'back_url' => 'index.php?controller=product&action=list',
     'submit_text' => $isEdit ? 'Update Product' : 'Create Product',
-    'extra_css' => ['/earth_grocer/public/css/cms-image-gallery.css'],
+    'extra_css' => ['/public/css/cms-image-gallery.css'],
     'extra_js' => [
-        '/earth_grocer/public/js/cms-image-gallery.js',
-        '/earth_grocer/public/js/product.js',
+        '/public/js/cms-image-gallery.js',
+        '/public/js/product.js',
     ],
     'hidden_fields' => $isEdit ? [
         'product_id' => $product['product_id'],
@@ -137,7 +137,7 @@ $formConfig = [
                 'entity_key' => 'product_id',
                 'entity_id' => $product['product_id'] ?? '',
                 'confirm_text' => 'Remove this product image?',
-                'base_url' => '/earth_grocer/public',
+                'base_url' => '/public',
             ]),
         ],
     ],
