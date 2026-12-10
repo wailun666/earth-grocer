@@ -6,6 +6,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends libpng-dev libj
     && docker-php-ext-install pdo_mysql gd \
     && rm -rf /var/lib/apt/lists/*
 
+# Production PHP settings (display_errors off so warnings cannot corrupt
+# headers) plus larger upload limits for CMS product images.
+RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
+    && printf 'upload_max_filesize=20M\npost_max_size=24M\n' > /usr/local/etc/php/conf.d/uploads.ini
+
 WORKDIR /var/www/html
 
 COPY . .
@@ -19,6 +24,10 @@ RUN cp deploy/isrgrootx1.pem /etc/ssl/certs/isrgrootx1.pem
 # build needs no network access (Render's build environment cannot always
 # reach packagist.org). The install step only runs if vendor/ is missing.
 RUN if [ ! -d vendor ]; then php composer.phar install --no-dev --optimize-autoloader; fi
+
+# Apache runs as www-data; it needs write access for CMS image uploads and
+# generated QR codes.
+RUN chown -R www-data:www-data /var/www/html/public
 
 # Frontend entry point is index.php at the web root (query-string routing),
 # admin portal lives under /cms
